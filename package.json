@@ -1,10 +1,11 @@
 {
   "name": "workflow-repo",
   "version": "1.0.0",
-  "description": "",
+  "description": "This is a workflow repository for my workflow course assignment.",
   "main": "index.js",
   "scripts": {
-    "dev": "npx tailwindcss -i ./css/input.css -o ./css/style.css --watch"
+    "dev": "npx tailwindcss -i ./css/input.css -o ./css/style.css --watch",
+    "prepare": "husky install"
   },
   "keywords": [],
   "author": "",
@@ -15,5 +16,14 @@
     "globals": "^17.15.1",
     "prettier": "^3.10.3",
     "tailwindcss": "^3.4.12"
+  },
+  "lint-staged": {
+    "*.js": [
+      "prettier --write",
+      "eslint --fix"
+    ],
+    "*.html": [
+      "prettier --write"
+    ]
   }
 }
